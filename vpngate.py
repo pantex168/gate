@@ -1442,3 +1442,4 @@ if __name__ == "__main__":
         die("INTERRUPT", "已被中断")
     except Exception as exc:  # noqa: BLE001
         die("FATAL", f"程序异常: {type(exc).__name__}: {exc}")
+      
